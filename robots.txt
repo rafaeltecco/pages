@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://digitalarsenal.com.br/sitemap.xml
