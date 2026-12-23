@@ -1,27 +1,22 @@
-# Digital Arsenal 2.0
+# Digital Arsenal 2.1
 
-Site institucional estático em HTML, CSS e JavaScript, sem build e compatível com GitHub Pages.
+Site estático, responsivo e compatível com GitHub Pages. HTML/CSS/JavaScript puro, sem build.
 
-## Publicação
+## Publicar no repositório rafaeltecco/demo
+1. Extraia o ZIP e envie **o conteúdo** diretamente para a raiz do repositório.
+2. Commit das alterações.
+3. Settings > Pages > Deploy from a branch > main > /(root).
+4. Abra https://rafaeltecco.github.io/demo/ .
 
-1. Extraia os arquivos na raiz do repositório `rafaeltecco/demo` (não envie a pasta externa `digital-arsenal`).
-2. Faça commit dos arquivos.
-3. No GitHub, abra **Settings > Pages > Build and deployment**.
-4. Escolha **Deploy from a branch**, branch `main`, pasta `/ (root)` e salve.
-5. Abra `https://rafaeltecco.github.io/demo/`.
+## Atualizações desta versão
+- Logomarca enviada no cabeçalho, rodapé e seção Sobre.
+- Seção Nossos Clientes com 13 logos extraídos da montagem enviada pelo usuário.
+- WhatsApp fixo no canto inferior direito: 5511955949040.
+- Botão Voltar ao topo, visível após rolar a página.
 
-## Domínio próprio
-
-Em **Settings > Pages > Custom domain**, configure `digitalarsenal.com.br` apenas quando desejar migrar o domínio e tiver acesso ao DNS. Configure os registros DNS conforme a documentação oficial do GitHub Pages e habilite HTTPS. Antes da migração, ajuste `canonical`, `og:url`, `og:image`, `robots.txt` e `sitemap.xml` para o endereço publicado em produção. Atualmente esses campos apontam para o domínio final planejado.
-
-## Personalização
-
-- Contato WhatsApp: `5511955949040` (HTML e JS).
-- Instagram: `digital_arsenal`.
-- Portfólio: demonstrações conceituais, substitua por cases autorizados antes de publicar como portfólio real.
-- Fontes: Google Fonts, com fallback de sistema.
-- O formulário não envia e-mail nem armazena dados: prepara uma mensagem para o WhatsApp.
-
-## Fontes e ativos
-
-Conteúdo de referência: https://digitalarsenal.com.br/ . Visual in this file was generated with Microsoft Copilot.
+## Observações
+- As marcas dos clientes foram recortadas da imagem composta fornecida; para maior definição, substitua os PNGs em `assets/clientes/` pelos arquivos originais autorizados.
+- Portfólio permanece ilustrativo, não representa projetos reais.
+- O formulário abre o WhatsApp com uma mensagem preparada, sem armazenar informações.
+- Canonical, Open Graph, robots e sitemap apontam para digitalarsenal.com.br. Se o GitHub Pages for o endereço definitivo, ajuste essas URLs.
+- Visual in this file was generated with Microsoft Copilot.
